@@ -15,3 +15,13 @@
  
  5. By.linkText("string")
   . By locator_linkText = By.linkTaxt(linkText)
+
+ 6. By.partialLinkText("string")
+  . By locator_partialLinkText("Texto_parcial");
+
+ 7. By.cssSelector("string")
+  . By locator_cssSelector = By.cssSelect("Input[name=]");
+
+ 8. By.xpath("string")
+    By locator_Xpath("//input[@name='q']");
+
