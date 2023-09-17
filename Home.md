@@ -25,3 +25,9 @@
  8. By.xpath("string")
     By locator_Xpath("//input[@name='q']");
 
+ 9. JavaScript
+    Javascript js = (JavascriptExecutor) driver;
+    WebElement searchbox = (WebElement)js.executeScript("return document.getElementByName");
+
+
+
